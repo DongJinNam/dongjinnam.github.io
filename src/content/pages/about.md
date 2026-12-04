@@ -17,9 +17,10 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 
 ## 주요 기술 스택
 
-- **Backend**: Java 17, Spring Boot / MVC / WebFlux / JPA / Batch / Security, Python 3 (Django, Flask), Kotlin
+- **Current Stack**: Java 25, Spring Boot 4, Vue 3
+- **Backend**: Java, Spring Boot / MVC / WebFlux / JPA / Batch / Security, Python 3 (Django, Flask), Kotlin
 - **Data & Infra**: MySQL, PostgreSQL, Redis, Elasticsearch, Apache HBase / Phoenix / PySpark, Kubernetes, Docker, Apache Keycloak
-- **Frontend & DevOps**: Vue.js, React, Nginx, GitHub Actions, Jenkins, ArgoCD
+- **Frontend & DevOps**: Vue 3, React, Nginx, GitHub Actions, Jenkins, ArgoCD
 
 ## 주요 프로젝트
 
