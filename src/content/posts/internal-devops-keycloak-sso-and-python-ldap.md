@@ -1,7 +1,7 @@
 ---
 title: "사내 DevOps 플랫폼 SSO 구축과 Java LDAP 모듈의 Python 포팅기"
 author: Dongjin Nam
-pubDatetime: 2026-12-04T21:30:00+09:00
+pubDatetime: 2026-12-04T21:00:00+09:00
 featured: false
 draft: false
 tags:

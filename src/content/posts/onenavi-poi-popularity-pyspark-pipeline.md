@@ -1,7 +1,7 @@
 ---
 title: "원내비 검색 품질을 높인 빅데이터 파이프라인: Pandas에서 PySpark까지"
 author: Dongjin Nam
-pubDatetime: 2026-12-04T21:20:00+09:00
+pubDatetime: 2026-12-04T21:02:00+09:00
 featured: false
 draft: false
 tags:

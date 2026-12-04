@@ -1,7 +1,7 @@
 ---
 title: "물류 플랫폼 주문 서비스 성능 개선: 비동기 벌크 조회와 MapStruct 전환"
 author: Dongjin Nam
-pubDatetime: 2026-12-04T21:10:00+09:00
+pubDatetime: 2026-12-04T21:04:00+09:00
 featured: false
 draft: false
 tags:
