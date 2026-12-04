@@ -40,4 +40,5 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 ## Contact
 
 - GitHub: [github.com/DongJinNam](https://github.com/DongJinNam)
+- LinkedIn: [linkedin.com/in/dongjin-nam-046535115](https://www.linkedin.com/in/dongjin-nam-046535115)
 - Email: [ehdwls6856@gmail.com](mailto:ehdwls6856@gmail.com)

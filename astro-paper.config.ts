@@ -30,6 +30,10 @@ export default defineAstroPaperConfig({
   },
   socials: [
     { name: "github", url: "https://github.com/DongJinNam" },
+    {
+      name: "linkedin",
+      url: "https://www.linkedin.com/in/dongjin-nam-046535115",
+    },
     { name: "mail", url: "mailto:ehdwls6856@gmail.com" },
   ],
   shareLinks: [
