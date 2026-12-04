@@ -7,6 +7,20 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 
 이 블로그는 "어떻게 만들었다"보다 **왜 설계를 바꿨고, 어떤 실측 근거로 검증했는지**를 남기는 엔지니어링 로그로 운영합니다.
 
+## 경력 요약
+
+- **카카오엔터프라이즈** (`2022.10 ~`) — `kakaocloud` 빌링 서비스(WebFlux API, Spring Batch, Admin) 개발 및 Kubernetes 운영
+- **KT** (`2018.07 ~ 2022.09`) — 물류 플랫폼(브로캐리) MSA 주문 서비스, 원내비 빅데이터(HBase·Phoenix·PySpark) 분석 서비스, 사내 DevOps 플랫폼(CHELSEA·Keycloak SSO) 및 공통보안모듈 개발
+- **영우씨엔아이** (`2014.02 ~ 2016.07`) — B2B 의류 디자인 CAD 개발 및 Qt 프레임워크 마이그레이션
+
+> 2024년 이후 주요 프로젝트는 정리되는 대로 추가할 예정입니다.
+
+## 주요 기술 스택
+
+- **Backend**: Java 17, Spring Boot / MVC / WebFlux / JPA / Batch / Security, Python 3 (Django, Flask), Kotlin
+- **Data & Infra**: MySQL, PostgreSQL, Redis, Elasticsearch, Apache HBase / Phoenix / PySpark, Kubernetes, Docker, Apache Keycloak
+- **Frontend & DevOps**: Vue.js, React, Nginx, GitHub Actions, Jenkins, ArgoCD
+
 ## 주요 프로젝트
 
 - **[dev-team-skills](https://github.com/DongJinNam/dev-team-skills)**: Claude Code, Codex, Antigravity, Cursor에서 동작하는 6-Owner AI 엔지니어링 스쿼드와 결정론적 검증 하네스.
