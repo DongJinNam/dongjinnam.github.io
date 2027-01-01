@@ -28,6 +28,7 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 ## 주요 프로젝트
 
 - **[dev-team-skills](https://github.com/DongJinNam/dev-team-skills)** — Claude Code, Codex, Antigravity, Cursor에서 기획부터 구현과 독립 보안 검토까지 여섯 역할로 나눠 진행하는 스킬 모음
+- **[encar-collector](https://github.com/DongJinNam/encar-collector)** — 중고차 매물 API와 보험이력을 결합·정제해 1인 신조 조건 차량을 추출하고 pandas·Excel 리포트로 분석하는 Python 데이터 수집 파이프라인
 
 [GitHub 프로필](https://github.com/DongJinNam)에서 다른 공개 프로젝트와 분야별 학습 기록을 볼 수 있습니다.
 
