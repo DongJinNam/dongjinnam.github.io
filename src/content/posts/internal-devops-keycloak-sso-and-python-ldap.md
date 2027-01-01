@@ -10,18 +10,18 @@ tags:
   - sso
   - ldap
   - python
-description: "사내 DevOps 플랫폼(CHELSEA)에 Apache Keycloak과 LDAP 기반 SSO를 적용해 중복 로그인을 없애고, Java 전용 사내 LDAP 모듈을 Python 공통모듈로 포팅해 Nexus에 배포한 과정을 정리합니다."
+description: "사내 DevOps 플랫폼에 Apache Keycloak과 LDAP 기반 SSO를 적용해 중복 로그인을 없애고, Java 전용 사내 LDAP 모듈을 Python 공통모듈로 포팅해 Nexus에 배포한 과정을 정리합니다."
 ---
 
 사내 개발 플랫폼을 운영하다 보면 기능 부족보다 **작은 마찰의 누적**이 도입을 가로막는 경우가 많습니다. GitLab, Jenkins, Nexus, 개발자 포털에 매번 따로 로그인해야 하거나, 사내 인증 모듈이 특정 언어(Java)만 지원해 다른 스택 팀이 연동하지 못하는 문제가 대표적입니다.
 
-KT SW아키텍처·공통SW 조직에서 사내 DevOps 플랫폼 **CHELSEA**에 **`Keycloak + LDAP` 기반 SSO**를 구축하고, **Java 전용 사내 LDAP 모듈을 Python 공통모듈로 포팅·배포**하며 공통모듈관리시스템을 고도화한 과정을 정리합니다.
+국내 통신사의 SW아키텍처·공통SW 조직에서 사내 DevOps 플랫폼에 **`Keycloak + LDAP` 기반 SSO**를 구축하고, **Java 전용 사내 LDAP 모듈을 Python 공통모듈로 포팅·배포**하며 공통모듈관리시스템을 고도화한 과정을 정리합니다.
 
-> **시리즈 안내**: 이 글은 2020~2023년 백엔드 프로젝트 회고 시리즈의 4편입니다. 사내 내부 보안 스펙과 연동 세부 경로는 공개 가능한 수준으로 일반화했습니다.
+> **시리즈 안내**: 이 글은 2020~2023년 백엔드 프로젝트 회고 시리즈의 4편입니다. 회사명·프로젝트명과 사내 보안 스펙은 공개 가능한 수준으로 일반화했습니다.
 
 ## 1. 배경: DevOps 도구 파편화와 언어 제약
 
-사내 개발 생산성을 높이기 위해 5명 규모로 오픈소스 기반 DevOps 플랫폼 **CHELSEA**를 구축했습니다.
+사내 개발 생산성을 높이기 위해 5명 규모로 오픈소스 기반 사내 DevOps 플랫폼을 구축했습니다.
 
 - **플랫폼 구성**: GitLab, Jenkins, Ansible, Nexus Repository, Apache Keycloak
 - **기술 스택**: Java 8, Python 3, Apache Keycloak, LDAP, PostgreSQL, Ansible, Spring Boot, Django
@@ -32,7 +32,7 @@ KT SW아키텍처·공통SW 조직에서 사내 DevOps 플랫폼 **CHELSEA**에 
 | ----------------------- | ------------------------------------------------------ | ---------------------------------------------------------- |
 | DevOps 웹 콘솔 인증     | GitLab·Jenkins·Nexus·포털마다 각각 로그인 필요         | `Apache Keycloak` + 사내 LDAP 사번 기반 SSO 통합           |
 | Python 서비스 LDAP 연동 | 사내 LDAP 모듈이 Java만 지원해 Python 서비스 연동 불가 | 기존 Java 모듈 연동 구조 분석 후 Python 공통모듈 개발·배포 |
-| 공통모듈 관리 웹        | 어드민 관리 효율 및 Python 기반 웹 요구사항 증가       | `CM2S`(Spring) → `Toppings`(Django)로 고도화               |
+| 공통모듈 관리 웹        | 어드민 관리 효율 및 Python 기반 웹 요구사항 증가       | 기존 Spring 기반 포털을 Django 기반으로 고도화             |
 
 ## 2. Keycloak + LDAP 기반 SSO 구축과 Ansible 배포
 
@@ -62,12 +62,12 @@ DevOps 웹 콘솔에서 개발자가 GitLab에 로그인하고, 빌드를 보러
 
 Python 기반 LDAP 공통모듈을 배포한 뒤, 해당 연도에 사내 프로젝트 대상 **공통모듈 기술 지원 컨설팅을 10건 이상** 완료했습니다. "지원하지 않는 언어라서 못 쓴다"는 제약을 팀 내부에서 직접 풀어 다른 팀의 반복 구현을 줄인 경험이었습니다.
 
-## 4. 공통모듈관리시스템 고도화: Spring(CM2S) → Django(Toppings)
+## 4. 공통모듈관리시스템 고도화: Spring → Django 전환
 
 공통보안모듈(패스워드 암호화 AES256/RSA, LDAP 연동, SMS 2차 인증, 소셜 OAuth 등)을 비롯한 사내 공통모듈을 관리하는 포털도 함께 운영했습니다.
 
-- **초기 버전 (`CM2S`)**: `Spring Boot` + `Thymeleaf`로 개발해 공통모듈 등록·조회를 지원하고, 등록된 모듈 현황을 IT 투자심의 근거 자료로 활용했습니다.
-- **고도화 (`Toppings`)**: 어드민 웹 페이지 관리 효율을 높이고 Python 기반 웹 서비스 요구사항을 충족하기 위해 프레임워크를 **Spring에서 Django로 전환**했습니다.
+- **초기 버전 (Spring)**: `Spring Boot` + `Thymeleaf`로 개발해 공통모듈 등록·조회를 지원하고, 등록된 모듈 현황을 IT 투자심의 근거 자료로 활용했습니다.
+- **고도화 버전 (Django)**: 어드민 웹 페이지 관리 효율을 높이고 Python 기반 웹 서비스 요구사항을 충족하기 위해 프레임워크를 **Spring에서 Django로 전환**했습니다.
   - 자주 사용하는 공통모듈을 빠르게 적용할 수 있도록 **Markdown 기반 웹 가이드** 제공
   - 모듈 Q&A 작성 시 담당 개발자에게 **이메일 알림**이 발송되도록 구현해 응대 속도 개선
 
