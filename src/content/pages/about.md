@@ -27,7 +27,10 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 
 ## 주요 프로젝트
 
-- **[dev-team-skills](https://github.com/DongJinNam/dev-team-skills)**: Claude Code, Codex, Antigravity, Cursor에서 동작하는 6-Owner AI 엔지니어링 스쿼드와 결정론적 검증 하네스.
+- **[dev-team-skills](https://github.com/DongJinNam/dev-team-skills)**는 Claude Code, Codex, Antigravity, Cursor에서 기획부터 구현과 독립 보안 검토까지 여섯 역할로 나눠 진행하는 스킬 모음입니다.
+- **[Silent-First PR & CI Guardian](https://github.com/DongJinNam/silent-first-pr-ci-guardian)**은 검토가 필요한 PR과 CI 실패를 골라 패치와 답변 초안을 만드는 프로토타입입니다.
+
+[GitHub 프로필](https://github.com/DongJinNam)에서 다른 공개 프로젝트와 분야별 학습 기록을 볼 수 있습니다.
 
 ## Open Source Contributions (Merged)
 
