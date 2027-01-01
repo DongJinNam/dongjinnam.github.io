@@ -21,6 +21,10 @@ import config from "./astro-paper.config";
 
 export default defineConfig({
   site: config.site.url,
+  redirects: {
+    "/posts/cloud-billing-sales-report-automation/":
+      "/posts/billing-sales-report-automation/",
+  },
   integrations: [
     mdx(),
     sitemap({

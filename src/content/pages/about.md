@@ -9,9 +9,9 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 
 ## 경력 요약
 
-- **클라우드 서비스 기업 (CSP)** (`2022.10 ~`)
-  - 클라우드 빌링 서비스(WebFlux API, Spring Batch, Admin) 개발 및 Kubernetes 운영
-- **국내 통신사** (`2018.07 ~ 2022.09`)
+- **빌링 시스템 개발** (`2022.10 ~`)
+  - 비용 조회 API, 정산 배치, 관리자 화면 개발 및 Kubernetes 운영
+- **물류·내비게이션 서비스 및 개발 플랫폼** (`2018.07 ~ 2022.09`)
   - 물류 중개 플랫폼 MSA 주문 서비스 개발 및 성능 개선
   - 내비게이션 빅데이터 분석 서비스(HBase · Phoenix · PySpark · Oozie) 및 검색 품질 개선 파이프라인 개발
   - 사내 DevOps 플랫폼(Keycloak SSO · Ansible) 구축 및 Java/Python 공통보안모듈 개발
