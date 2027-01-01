@@ -3,7 +3,7 @@ title: About
 description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 기술 블로그입니다.
 ---
 
-안녕하세요. 백엔드 개발, 클라우드, AI 에이전트 엔지니어링을 다루는 **남동진(Dongjin Nam)**입니다.
+안녕하세요. 백엔드 개발, 클라우드, AI 에이전트 엔지니어링을 다루는 **남동진**(Dongjin Nam)입니다.
 
 이 블로그는 "어떻게 만들었다"보다 **왜 설계를 바꿨고, 어떤 실측 근거로 검증했는지**를 남기는 엔지니어링 로그로 운영합니다.
 
@@ -11,12 +11,12 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 
 - **빌링 시스템 개발** (`2022.10 ~`)
   - 비용 조회 API, 정산 배치, 관리자 화면 개발 및 Kubernetes 운영
+  - 대용량 비용 조회 성능 개선, MySQL→MongoDB 전환 정합성 검증, 시간 마감·빌링그룹별 청구 및 수납 상태 통합 설계
+  - Reactor/R2DBC 안정성 개선, 결제 트랜잭션 교착 검증 및 배포 전 SQL 스키마 리뷰 프로세스 정착
 - **물류·내비게이션 서비스 및 개발 플랫폼** (`2018.07 ~ 2022.09`)
   - 물류 중개 플랫폼 MSA 주문 서비스 개발 및 성능 개선
   - 내비게이션 빅데이터 분석 서비스(HBase · Phoenix · PySpark · Oozie) 및 검색 품질 개선 파이프라인 개발
   - 사내 DevOps 플랫폼(Keycloak SSO · Ansible) 구축 및 Java/Python 공통보안모듈 개발
-
-> 2024년 이후 주요 프로젝트는 정리되는 대로 추가할 예정입니다.
 
 ## 주요 기술 스택
 
@@ -27,8 +27,7 @@ description: 백엔드·클라우드·AI 에이전트 엔지니어 남동진의 
 
 ## 주요 프로젝트
 
-- **[dev-team-skills](https://github.com/DongJinNam/dev-team-skills)**는 Claude Code, Codex, Antigravity, Cursor에서 기획부터 구현과 독립 보안 검토까지 여섯 역할로 나눠 진행하는 스킬 모음입니다.
-- **[Silent-First PR & CI Guardian](https://github.com/DongJinNam/silent-first-pr-ci-guardian)**은 검토가 필요한 PR과 CI 실패를 골라 패치와 답변 초안을 만드는 프로토타입입니다.
+- **[dev-team-skills](https://github.com/DongJinNam/dev-team-skills)** — Claude Code, Codex, Antigravity, Cursor에서 기획부터 구현과 독립 보안 검토까지 여섯 역할로 나눠 진행하는 스킬 모음
 
 [GitHub 프로필](https://github.com/DongJinNam)에서 다른 공개 프로젝트와 분야별 학습 기록을 볼 수 있습니다.
 
